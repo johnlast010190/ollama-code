@@ -19,7 +19,7 @@ const ollamaDarkColors: ColorsTheme = {
   AccentRed: '#F26D78',
   Comment: '#646A71',
   Gray: '#3D4149',
-  GradientColors: ['#FFD700', '#da7959'],
+  GradientColors: ['#FF4500', '#8B0000'],
 };
 
 export const OllamaDark: Theme = new Theme(
